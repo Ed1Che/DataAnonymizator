@@ -1,0 +1,37 @@
+# Environments & secrets
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Raw (pre-anonymization) data must never be committed.
+# Synthetic or not, this enforces the raw/processed separation policy.
+data/raw/*
+database/femdiginomics.db
+
+# Processed / output artifacts are generated, not versioned
+data/processed/*
+data/output/*
+logs/*
+
+# Keep directory markers
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/output/.gitkeep
+!logs/.gitkeep
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

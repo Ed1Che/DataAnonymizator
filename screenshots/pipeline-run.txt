@@ -1,0 +1,24 @@
+$ dataanonymizator seed --count 1500
+2026-07-11 12:37:23,990 INFO seed: Seeded 1500 synthetic participants into sqlite:
+Seeded 1500 synthetic participants (fictional data).
+
+$ dataanonymizator run
+2026-07-11 12:37:24,931 INFO dataanonymizator.pipeline: stage validation       in : 1500 records
+2026-07-11 12:37:24,935 INFO dataanonymizator.pipeline: stage validation       out: 1500 records
+2026-07-11 12:37:24,936 INFO dataanonymizator.pipeline: stage pii_detection    in : 1500 records
+2026-07-11 12:37:24,942 INFO dataanonymizator.pipeline: stage pii_detection    out: 1500 records
+2026-07-11 12:37:24,942 INFO dataanonymizator.pipeline: stage pseudonymization in : 1500 records
+2026-07-11 12:37:24,953 INFO dataanonymizator.pipeline: stage pseudonymization out: 1500 records
+2026-07-11 12:37:24,953 INFO dataanonymizator.pipeline: stage masking          in : 1500 records
+2026-07-11 12:37:24,957 INFO dataanonymizator.pipeline: stage masking          out: 1500 records
+2026-07-11 12:37:24,957 INFO dataanonymizator.pipeline: stage text_redaction   in : 1500 records
+2026-07-11 12:37:25,245 INFO dataanonymizator.pipeline: stage text_redaction   out: 1500 records
+2026-07-11 12:37:25,245 INFO dataanonymizator.pipeline: stage generalization   in : 1500 records
+2026-07-11 12:37:25,271 INFO dataanonymizator.pipeline: stage generalization   out: 1500 records
+2026-07-11 12:37:25,271 INFO dataanonymizator.pipeline: stage k_anonymity      in : 1500 records
+2026-07-11 12:37:25,347 INFO dataanonymizator.pipeline: stage k_anonymity      out: 1453 records
+2026-07-11 12:37:25,347 INFO dataanonymizator.pipeline: stage risk_assessment  in : 1453 records
+2026-07-11 12:37:26,922 INFO dataanonymizator.pipeline: stage risk_assessment  out: 1453 records
+2026-07-11 12:37:26,922 INFO dataanonymizator.pipeline: stage export           in : 1453 records
+2026-07-11 12:37:27,001 INFO dataanonymizator.pipeline: stage export           out: 1453 records
+Run 5e1970e7a187: 1500 records in, 1453 out (k=5, 47 suppressed). Outputs + risk report in /home/edi-baraka/DataAnonymizator/data/output

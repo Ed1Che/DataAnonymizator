@@ -1,0 +1,54 @@
+{
+  "_comment": "Kenyan administrative geography (real public place names) plus informal settlements and landmarks. Used to synthesize fake records and to recognize place mentions in narratives.",
+  "counties": {
+    "Nairobi": {
+      "Kibra": ["Laini Saba", "Lindi", "Makina", "Woodley/Kenyatta Golf Course", "Sarang'ombe"],
+      "Mathare": ["Hospital", "Mabatini", "Huruma", "Ngei", "Mlango Kubwa", "Kiamaiko"],
+      "Embakasi East": ["Upper Savanna", "Lower Savanna", "Embakasi", "Utawala", "Mihango"],
+      "Kasarani": ["Clay City", "Mwiki", "Kasarani", "Njiru", "Ruai"],
+      "Dagoretti North": ["Kilimani", "Kawangware", "Gatina", "Kileleshwa", "Kabiro"]
+    },
+    "Kiambu": {
+      "Thika Town": ["Township", "Kamenu", "Hospital", "Gatuanyaga", "Ngoliba"],
+      "Ruiru": ["Gitothua", "Biashara", "Gatongora", "Kahawa Sukari", "Kahawa Wendani"],
+      "Kikuyu": ["Karai", "Nachu", "Sigona", "Kikuyu", "Kinoo"]
+    },
+    "Machakos": {
+      "Machakos Town": ["Kalama", "Mua", "Mutituni", "Machakos Central", "Mumbuni North"],
+      "Athi River": ["Athi River", "Kinanie", "Muthwani", "Syokimau/Mulolongo"]
+    },
+    "Kisumu": {
+      "Kisumu Central": ["Railways", "Migosi", "Shaurimoyo Kaloleni", "Market Milimani", "Kondele"],
+      "Kisumu East": ["Kajulu", "Kolwa East", "Manyatta B", "Nyalenda A"]
+    },
+    "Nakuru": {
+      "Nakuru Town East": ["Biashara", "Kivumbini", "Flamingo", "Menengai", "Nakuru East"],
+      "Naivasha": ["Biashara", "Hells Gate", "Lake View", "Maiella", "Mai Mahiu"]
+    },
+    "Mombasa": {
+      "Mvita": ["Mji Wa Kale/Makadara", "Tudor", "Tononoka", "Shimanzi/Ganjoni", "Majengo"],
+      "Likoni": ["Mtongwe", "Shika Adabu", "Bofu", "Likoni", "Timbwani"]
+    }
+  },
+  "settlements": [
+    "Kibera Soweto", "Kibera Gatwekera", "Kibera Kianda", "Mathare 4A", "Mathare Area 2",
+    "Korogocho", "Mukuru kwa Njenga", "Mukuru kwa Reuben", "Dandora Phase 2",
+    "Kawangware 56", "Kangemi", "Githurai 44", "Githurai 45", "Zimmerman",
+    "Umoja Innercore", "Pipeline Embakasi", "Bangladesh Mombasa", "Nyalenda",
+    "Manyatta", "Obunga", "Kaptembwa", "Kwa Rhonda", "Gioto", "Majengo Thika",
+    "Kiandutu", "Misuuni", "Mjini Machakos"
+  ],
+  "streets": [
+    "Biashara Street", "Moi Avenue", "Kenyatta Avenue", "Ronald Ngala Street",
+    "Tom Mboya Street", "Jogoo Road", "Juja Road", "Kangundo Road", "Ngong Road",
+    "Outer Ring Road", "Thika Road", "Oginga Odinga Street", "Kenyatta Highway",
+    "Haile Selassie Avenue", "Landhies Road", "Mfangano Street", "Luthuli Avenue"
+  ],
+  "landmarks": [
+    "Gikomba Market", "Toi Market", "Kongowea Market", "Kibuye Market",
+    "Marikiti", "Muthurwa Market", "City Stadium", "Nyayo Stadium",
+    "Kamukunji Grounds", "Uhuru Park", "Jeevanjee Gardens", "Kencom",
+    "Railways Bus Station", "Machakos Country Bus", "Kondele Roundabout",
+    "Nakuru Wakulima Market", "Likoni Ferry", "Marikiti Mombasa"
+  ]
+}

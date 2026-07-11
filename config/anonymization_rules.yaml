@@ -1,0 +1,100 @@
+# ============================================================================
+# DataAnonymizator — anonymization policy as code
+# ----------------------------------------------------------------------------
+# This file is the single source of truth for HOW each field is anonymized.
+# Changes here are governance decisions: review per docs/governance-protocol.md
+# before merging. Every pipeline run records the SHA-256 of this file in the
+# audit log so any output can be traced back to the exact policy that made it.
+# ============================================================================
+
+version: 1
+
+# --- Field-level rules (structured data) ------------------------------------
+# techniques: pseudonymize | hash | mask_phone | drop | generalize_age |
+#             bucket_currency | generalize_date | keep
+fields:
+  participant_id:   { technique: pseudonymize }
+  full_name:        { technique: drop, reason: "Direct identifier; pseudonym replaces it" }
+  national_id:      { technique: hash, algorithm: sha256_salted }
+  phone_number:     { technique: mask_phone, keep_prefix: 4, keep_suffix: 2 }
+  age:              { technique: generalize_age, band_width: 5 }
+  county:           { technique: keep }
+  sub_county:       { technique: keep }
+  ward:             { technique: keep }          # k-anonymity may generalize to sub_county
+  settlement:       { technique: drop, reason: "Small-area indirect identifier" }
+  street:           { technique: drop, reason: "Small-area indirect identifier" }
+  gps:              { technique: drop, reason: "Exact location; never exported" }
+  occupation:       { technique: keep }          # quasi-identifier, handled by k-anonymity
+  monthly_income:   { technique: bucket_currency, bucket_size: 1000 }
+  savings_balance:  { technique: bucket_currency, bucket_size: 1000 }
+  debt_balance:     { technique: bucket_currency, bucket_size: 1000 }
+  loan_amount:      { technique: bucket_currency, bucket_size: 1000 }
+  health_expenses:  { technique: bucket_currency, bucket_size: 500 }
+  chama_contribution: { technique: bucket_currency, bucket_size: 200 }
+  chama_name:       { technique: drop, reason: "Group membership can identify small groups" }
+  household_size:   { technique: keep }          # quasi-identifier
+  children_count:   { technique: keep }
+  education:        { technique: keep }          # quasi-identifier
+  marital_status:   { technique: keep }
+  narrative:        { technique: redact_text }
+  collection_date:  { technique: generalize_date, granularity: month }
+
+# --- Free-text redaction -----------------------------------------------------
+text_redaction:
+  # Order matters: more specific recognizers run before generic ones.
+  recognizers:
+    - phone
+    - national_id
+    - amount
+    - date
+    - chama
+    - hospital
+    - school
+    - business
+    - landmark
+    - location
+    - person
+  placeholders:
+    person: "[NAME]"
+    location: "[LOCATION]"
+    phone: "[PHONE]"
+    national_id: "[ID]"
+    amount: "[AMOUNT]"
+    date: "[DATE]"
+    hospital: "[HOSPITAL]"
+    school: "[SCHOOL]"
+    business: "[BUSINESS]"
+    chama: "[CHAMA]"
+    landmark: "[LANDMARK]"
+
+# --- k-anonymity --------------------------------------------------------------
+k_anonymity:
+  k: 5                      # supported presets: 3, 5, 10 (any positive int works)
+  quasi_identifiers:
+    - age_band
+    - ward
+    - household_size
+    - education
+    - occupation
+  # Generalization ladder applied top-to-bottom until every group reaches
+  # size k; records still below k after the ladder are suppressed. Later
+  # rungs are aggressive on purpose — with a few hundred records and five
+  # QIs, honest k-anonymity demands coarse categories (the report shows
+  # exactly how far the ladder had to go).
+  generalization_ladder:
+    - { field: ward,           action: replace_with, source: sub_county }
+    - { field: occupation,     action: map_with, dictionary: occupation_categories }
+    - { field: household_size, action: band, width: 3 }
+    - { field: age_band,       action: widen_band, width: 10 }
+    - { field: ward,           action: replace_with, source: county }
+    - { field: education,      action: map_with, dictionary: education_groups }
+    - { field: household_size, action: collapse, value: Any }
+    - { field: occupation,     action: collapse, value: Any }
+    - { field: age_band,       action: widen_band, width: 20 }
+  max_suppression_rate: 0.15   # fail the run if we must suppress more than 15%
+
+# --- Risk assessment ----------------------------------------------------------
+risk:
+  # A record is "high risk" if its QI group size is below this even after
+  # anonymization (should be 0 by construction; the check is defense in depth).
+  min_group_size: 5

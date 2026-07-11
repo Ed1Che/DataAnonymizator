@@ -1,0 +1,20 @@
+%% Data flow: raw zone -> pipeline -> research zone
+%% Render: mmdc -i data-flow.mmd -o data-flow.svg   (or paste into mermaid.live)
+flowchart TD
+    RAW[("data/raw/femdiginomics.db<br/>synthetic personal data")]
+    V[Validation]
+    D[PII detection]
+    P[Pseudonymization]
+    M[Masking]
+    T[Text redaction]
+    G[Generalization]
+    K[k-anonymity]
+    R[Risk assessment<br/>leak scan gate]
+    E[Export CSV/JSON/SQLite<br/>read-only]
+    OUT[("data/output/")]
+    LINK[("linkage_store.json<br/>0600 · never exported")]
+    AUDIT[("logs/audit.log<br/>append-only · no PII")]
+
+    RAW --> V --> D --> P --> M --> T --> G --> K --> R --> E --> OUT
+    P -.-> LINK
+    V & D & P & M & T & G & K & R & E -.-> AUDIT

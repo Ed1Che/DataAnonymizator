@@ -1,0 +1,35 @@
+{
+  "_comment": "Fictional organization names (chamas, small businesses) plus real public institutions (hospitals, schools) used for synthesis and recognition. Fictional entries do not refer to real groups.",
+  "chamas": [
+    "Upendo Chama", "Umoja Women Group", "Tumaini Chama", "Baraka Sacco Group",
+    "Neema Women Chama", "Faulu Chama", "Maendeleo Mamas", "Imani Circle",
+    "Ushirika Wa Akina Mama", "Bidii Chama", "Amani Women Group", "Jipange Chama",
+    "Furaha Merry-Go-Round", "Pamoja Twaweza Group", "Sifa Chama",
+    "Malkia Investment Group", "Zawadi Chama", "Wema Table Banking",
+    "Riziki Women Group", "Subira Chama", "Nuru Mamas", "Ebenezer Chama",
+    "Shukrani Group", "Tujiinue Chama", "Mshikamano Women Group"
+  ],
+  "hospitals": [
+    "Kenyatta National Hospital", "Mbagathi Hospital", "Mama Lucy Kibaki Hospital",
+    "Pumwani Maternity Hospital", "Coast General Hospital", "Jaramogi Oginga Odinga Hospital",
+    "Nakuru Level 5 Hospital", "Machakos Level 5 Hospital", "Thika Level 5 Hospital",
+    "Kiambu Level 5 Hospital", "Mama Margaret Kenyatta Hospital", "St. Mary's Mission Hospital",
+    "Coptic Hospital", "Kibera South Health Centre", "Mathare North Health Centre",
+    "Lang'ata Health Centre", "Riruta Health Centre", "Makadara Health Centre"
+  ],
+  "schools": [
+    "Olympic Primary School", "Kibera Primary School", "Mathare North Primary",
+    "St. Teresa's Girls Secondary", "Moi Girls High School", "Pumwani Girls Secondary",
+    "Jamhuri High School", "Eastleigh High School", "Dr. Krapf Primary",
+    "Ayany Primary School", "Toi Primary School", "Mukuru Primary School",
+    "Star of Hope Academy", "Bridge Academy Dandora", "Little Angels Academy",
+    "Upendo Junior Academy", "Golden Gate Academy", "Victory Preparatory School"
+  ],
+  "businesses": [
+    "Mama Ntilie Kibanda", "Blessed Cereals Shop", "Neema Salon", "Baraka Butchery",
+    "Tumaini Tailoring", "Jikoni Fresh Groceries", "Mercy Mitumba Stall",
+    "Upendo Vegetables Kiosk", "Faida Mpesa Shop", "Imani Boutique",
+    "Wema General Shop", "Riziki Fish Stall", "Bidii Charcoal Dealer",
+    "Amani Chapati Point", "Zawadi Duka", "Nuru Hardware", "Sifa Cyber Cafe"
+  ]
+}

@@ -1,0 +1,30 @@
+===== dataanonymizator run --k 3 =====
+- **Run ID:** `6b6f824e99ce`
+- **Timestamp (UTC):** 2026-07-11T09:37:27.808438+00:00
+- **Policy hash (anonymization_rules.yaml, SHA-256):** `99fa3355957f6303cdc953bb4efe8635e3fbc692641df17cc47923b992b152de`
+- **Records ingested:** 1500
+- **Bucketed:** `monthly_income`, `savings_balance`, `debt_balance`, `loan_amount`, `health_expenses`, `chama_contribution`
+- **Dropped:** `full_name`, `settlement`, `street`, `chama_name`
+- **Generalized:** `age`, `collection_date`
+- **Hashed:** `national_id`
+
+===== dataanonymizator run --k 5 =====
+- **Run ID:** `72e52fb12c27`
+- **Timestamp (UTC):** 2026-07-11T09:37:30.578618+00:00
+- **Policy hash (anonymization_rules.yaml, SHA-256):** `99fa3355957f6303cdc953bb4efe8635e3fbc692641df17cc47923b992b152de`
+- **Records ingested:** 1500
+- **Bucketed:** `monthly_income`, `savings_balance`, `debt_balance`, `loan_amount`, `health_expenses`, `chama_contribution`
+- **Dropped:** `full_name`, `settlement`, `street`, `chama_name`
+- **Generalized:** `age`, `collection_date`
+- **Hashed:** `national_id`
+
+===== dataanonymizator run --k 10 =====
+- **Run ID:** `3f07f22283b3`
+- **Timestamp (UTC):** 2026-07-11T09:37:33.398022+00:00
+- **Policy hash (anonymization_rules.yaml, SHA-256):** `99fa3355957f6303cdc953bb4efe8635e3fbc692641df17cc47923b992b152de`
+- **Records ingested:** 1500
+- **Bucketed:** `monthly_income`, `savings_balance`, `debt_balance`, `loan_amount`, `health_expenses`, `chama_contribution`
+- **Dropped:** `full_name`, `settlement`, `street`, `chama_name`
+- **Generalized:** `age`, `collection_date`
+- **Hashed:** `national_id`
+

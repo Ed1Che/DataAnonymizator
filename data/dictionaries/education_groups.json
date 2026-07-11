@@ -1,0 +1,9 @@
+{
+  "_comment": "Generalization mapping used by the k-anonymity ladder: education level -> broad group.",
+  "None": "Primary or less",
+  "Primary incomplete": "Primary or less",
+  "Primary complete": "Primary or less",
+  "Secondary incomplete": "Secondary",
+  "Secondary complete": "Secondary",
+  "Tertiary/College": "Tertiary"
+}

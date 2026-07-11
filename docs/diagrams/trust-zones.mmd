@@ -1,0 +1,24 @@
+%% Trust zones and role access
+flowchart LR
+    subgraph rawzone["RAW ZONE — restricted"]
+        DB[(raw database)]
+        LS[(linkage store)]
+        SALT[[HASH_SALT env]]
+    end
+    subgraph pipezone["PIPELINE — automated"]
+        PIPE[anonymization pipeline]
+    end
+    subgraph pubzone["RESEARCH ZONE — read-only"]
+        DS[(research dataset)]
+        RR[risk report]
+    end
+
+    DB --> PIPE --> DS
+    PIPE --> RR
+    PIPE -.writes.-> LS
+    SALT -.-> PIPE
+
+    CUST([Data custodian]) --- rawzone
+    ENG([Privacy engineer]) --- pipezone
+    RES([Researcher]) --- pubzone
+    DPO([Governance / DPO]) --- RR

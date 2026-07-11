@@ -1,0 +1,32 @@
+{
+  "_comment": "Fictional-use name pools. Common Kenyan given names and family names used ONLY to synthesize fake participants and to recognize name-shaped tokens in narratives. No entry refers to a real person.",
+  "female_first_names": [
+    "Mary", "Wanjiku", "Achieng", "Akinyi", "Atieno", "Awino", "Njeri", "Wambui",
+    "Wangari", "Nyambura", "Wairimu", "Muthoni", "Mwende", "Mumbua", "Ndanu",
+    "Kanini", "Halima", "Fatuma", "Amina", "Zainab", "Khadija", "Naliaka",
+    "Nekesa", "Nafula", "Namalwa", "Chebet", "Chepkoech", "Jepkorir", "Cherono",
+    "Jebet", "Kerubo", "Kwamboka", "Moraa", "Nyaboke", "Bosibori", "Grace",
+    "Faith", "Mercy", "Joyce", "Esther", "Ruth", "Naomi", "Beatrice", "Catherine",
+    "Margaret", "Jane", "Rose", "Agnes", "Lucy", "Ann", "Sarah", "Rebecca",
+    "Dorcas", "Tabitha", "Priscilla", "Veronica", "Josephine", "Pauline",
+    "Caroline", "Charity", "Gladys", "Hellen", "Irene", "Janet", "Lilian",
+    "Monica", "Nancy", "Pamela", "Peninah", "Salome", "Susan", "Winnie"
+  ],
+  "male_first_names": [
+    "John", "Peter", "James", "Otieno", "Ochieng", "Odhiambo", "Onyango",
+    "Kamau", "Njoroge", "Mwangi", "Karanja", "Kipchoge", "Kiprotich", "Mutua",
+    "Musyoka", "Wafula", "Wekesa", "Barasa", "Omondi", "Owino", "Gitau",
+    "Njuguna", "Kariuki", "Maina", "Kimani", "Daniel", "Samuel", "David",
+    "Joseph", "Stephen", "Francis", "Patrick", "Charles", "George", "Michael"
+  ],
+  "surnames": [
+    "Wanjiku", "Kamau", "Otieno", "Achieng", "Mwangi", "Njoroge", "Odhiambo",
+    "Onyango", "Akinyi", "Atieno", "Chebet", "Kiprotich", "Cherono", "Mutua",
+    "Musyoka", "Mwende", "Wafula", "Nekesa", "Barasa", "Wekesa", "Kerubo",
+    "Moraa", "Kwamboka", "Njeri", "Wambui", "Muthoni", "Nyambura", "Wangari",
+    "Karanja", "Gitau", "Kariuki", "Maina", "Kimani", "Njuguna", "Omondi",
+    "Owino", "Halima", "Fatuma", "Amina", "Hassan", "Ali", "Mohamed",
+    "Mwikali", "Ndunge", "Kaloki", "Kilonzo", "Makau", "Munyao", "Nzisa"
+  ],
+  "honorifics": ["Mama", "Bi.", "Bibi", "Mzee", "Baba", "Shosho", "Nyanya", "Auntie", "Sista"]
+}
